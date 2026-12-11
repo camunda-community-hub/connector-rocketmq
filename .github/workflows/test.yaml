@@ -19,6 +19,6 @@ jobs:
           cache: 'maven'
       - uses: actions/setup-node@v3
         with:
-          node-version: '16'
+          node-version: '26'
       - name: Build Artifact
         run: mvn --batch-mode clean verify -PcheckFormat
